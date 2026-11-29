@@ -15,10 +15,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Archiving of notebooks
 - Linking of markdown notes to each other
 - Collection backup functionality
+- Colored titles for markdown notes
+- Synchronized scrolling for markdown notes
+- Adwaita theme because Linux deserves some love
+- Code coloring based on programming language
+- Mermaid.js support for markdown notes
 
 ### Changed
 
 - Upgraded components to fix vulnerabilities
+- Improved note search
+- Faster note opening
+- More secure note encryption
 
 ### Fixed
 
